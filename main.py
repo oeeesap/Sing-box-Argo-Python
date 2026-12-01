@@ -5,9 +5,9 @@ from flask import Flask
 
 # 环境变量配置；填入 ARGO_DOMAIN 和 ARGO_AUTH 使用固定隧道
 os.environ.setdefault('FILE_PATH', '.cache')
-os.environ.setdefault('UUID', '5520fab5-56d4-48cb-8156-e58b1cc18442')
-os.environ.setdefault('ARGO_DOMAIN', '')
-os.environ.setdefault('ARGO_AUTH', '')
+os.environ.setdefault('UUID', 'f3aba8ff-4e77-495e-bb2d-142e28845a75')
+os.environ.setdefault('ARGO_DOMAIN', 'xsdd.kkkkk.de5.net')
+os.environ.setdefault('ARGO_AUTH', 'eyJhIjoiYzNmMGVmOWE3NzVlMDQwZjNkMzlhMDY1MTczMGFmNGYiLCJ0IjoiNzNmMzU0ZWUtZTZkZS00ZTg4LWIwYWYtMjYzMzUzNGYxMzc1IiwicyI6IkdEWENRK1Fqc1lETlZiUi9mU2RuRTlJclI3bXNnZmNxdlIxZ1RjSnRZTG89In0=')
 os.environ.setdefault('ARGO_PORT', '8001')
 os.environ.setdefault('CFIP', 'saas.sin.fan')
 os.environ.setdefault('CFPORT', '443')
